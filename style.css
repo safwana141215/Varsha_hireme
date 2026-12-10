@@ -27,6 +27,14 @@ h1 {
   color: #b8385f;
 }
 
+img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
 .name { margin: 0; font-size: 1.4rem; font-weight: 700; }
 
 ul {
@@ -47,6 +55,7 @@ li {
 
 h2 { margin: 24px 0 4px; font-size: 1.1rem; color: #b8385f; }
 p { margin-top: 0; }
+p a { color: #b8385f; font-weight: 700; }
 
 .button {
   display: block;
